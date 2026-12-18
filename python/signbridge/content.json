@@ -1,0 +1,1091 @@
+{
+  "signs": [
+    {
+      "letter": "A",
+      "title": "Letter A",
+      "description": "Make a fist with your thumb resting against the side of your index finger.",
+      "tip": "Keep your thumb beside the fist, not across the front.",
+      "kind": "alphabet",
+      "image": "/signs/A.jpg",
+      "video": "/signs/A.mp4"
+    },
+    {
+      "letter": "B",
+      "title": "Letter B",
+      "description": "Hold your four fingers straight up, together, with your thumb tucked across your palm.",
+      "tip": "Keep your fingers together and your palm facing forward.",
+      "kind": "alphabet",
+      "image": "/signs/B.jpg",
+      "video": "/signs/B.mp4"
+    },
+    {
+      "letter": "C",
+      "title": "Letter C",
+      "description": "Curve your fingers and thumb to make the shape of the letter C.",
+      "tip": "Leave a clear opening on the right side of the C.",
+      "kind": "alphabet",
+      "image": "/signs/C.jpg",
+      "video": "/signs/C.mp4"
+    },
+    {
+      "letter": "D",
+      "title": "Letter D",
+      "description": "Point your index finger up. Touch your thumb to the tips of your other three fingers.",
+      "tip": "Make a small circle below your upright index finger.",
+      "kind": "alphabet",
+      "image": "/signs/D.jpg",
+      "video": "/signs/D.mp4"
+    },
+    {
+      "letter": "E",
+      "title": "Letter E",
+      "description": "Curl all four fingertips down toward your palm, with your thumb tucked underneath.",
+      "tip": "Keep your fingertips close together in a compact shape.",
+      "kind": "alphabet",
+      "image": "/signs/E.jpg",
+      "video": "/signs/E.mp4"
+    },
+    {
+      "letter": "F",
+      "title": "Letter F",
+      "description": "Touch your thumb and index finger to make a circle. Extend your other three fingers.",
+      "tip": "The circle is the key: do not confuse this with D.",
+      "kind": "alphabet",
+      "image": "/signs/F.jpg",
+      "video": "/signs/F.mp4"
+    },
+    {
+      "letter": "G",
+      "title": "Letter G",
+      "description": "Point your index finger and thumb sideways, parallel to each other.",
+      "tip": "Keep your hand horizontal and your other fingers curled.",
+      "kind": "alphabet",
+      "image": "/signs/G.jpg",
+      "video": "/signs/G.mp4"
+    },
+    {
+      "letter": "H",
+      "title": "Letter H",
+      "description": "Extend your index and middle fingers sideways together. Curl the other fingers.",
+      "tip": "Unlike U, the fingers point sideways, not upward.",
+      "kind": "alphabet",
+      "image": "/signs/H.jpg",
+      "video": "/signs/H.mp4"
+    },
+    {
+      "letter": "I",
+      "title": "Letter I",
+      "description": "Raise your pinky while keeping your other fingers curled into a fist.",
+      "tip": "Keep your thumb across your curled fingers.",
+      "kind": "alphabet",
+      "image": "/signs/I.jpg",
+      "video": "/signs/I.mp4"
+    },
+    {
+      "letter": "J",
+      "title": "Letter J",
+      "description": "Start with I, then trace a small J in the air with your pinky.",
+      "tip": "This letter needs movement. The still handshape is the same as I.",
+      "motion": true,
+      "kind": "alphabet",
+      "image": "/signs/J.jpg",
+      "video": "/signs/J.mp4"
+    },
+    {
+      "letter": "K",
+      "title": "Letter K",
+      "description": "Extend your index and middle fingers in a V, with your thumb between them.",
+      "tip": "Keep your palm forward and your thumb visible between the fingers.",
+      "kind": "alphabet",
+      "image": "/signs/K.jpg",
+      "video": "/signs/K.mp4"
+    },
+    {
+      "letter": "L",
+      "title": "Letter L",
+      "description": "Extend your index finger up and thumb out to form an L. Curl your other fingers.",
+      "tip": "Make a clear right angle between your thumb and index finger.",
+      "kind": "alphabet",
+      "image": "/signs/L.jpg",
+      "video": "/signs/L.mp4"
+    },
+    {
+      "letter": "M",
+      "title": "Letter M",
+      "description": "Tuck your thumb under your three curled fingers.",
+      "tip": "Three fingers cover the thumb. Compare with N and T.",
+      "kind": "alphabet",
+      "image": "/signs/M.jpg",
+      "video": "/signs/M.mp4"
+    },
+    {
+      "letter": "N",
+      "title": "Letter N",
+      "description": "Tuck your thumb under your index and middle fingers.",
+      "tip": "Two fingers cover the thumb, not three.",
+      "kind": "alphabet",
+      "image": "/signs/N.jpg",
+      "video": "/signs/N.mp4"
+    },
+    {
+      "letter": "O",
+      "title": "Letter O",
+      "description": "Curve all your fingers and thumb together to make a round O.",
+      "tip": "Make a complete circle, unlike the open C shape.",
+      "kind": "alphabet",
+      "image": "/signs/O.jpg",
+      "video": "/signs/O.mp4"
+    },
+    {
+      "letter": "P",
+      "title": "Letter P",
+      "description": "Make the K handshape, then point it downward.",
+      "tip": "The downward orientation distinguishes P from K.",
+      "kind": "alphabet",
+      "image": "/signs/P.jpg",
+      "video": "/signs/P.mp4"
+    },
+    {
+      "letter": "Q",
+      "title": "Letter Q",
+      "description": "Make the G handshape, then point your index finger and thumb downward.",
+      "tip": "Keep your index and thumb parallel and close together.",
+      "kind": "alphabet",
+      "image": "/signs/Q.jpg",
+      "video": "/signs/Q.mp4"
+    },
+    {
+      "letter": "R",
+      "title": "Letter R",
+      "description": "Extend your index and middle fingers upward and cross them.",
+      "tip": "Cross your fingers clearly rather than spreading them into V.",
+      "kind": "alphabet",
+      "image": "/signs/R.jpg",
+      "video": "/signs/R.mp4"
+    },
+    {
+      "letter": "S",
+      "title": "Letter S",
+      "description": "Make a tight fist with your thumb crossing in front of your fingers.",
+      "tip": "The thumb crosses the front, unlike A where it rests on the side.",
+      "kind": "alphabet",
+      "image": "/signs/S.jpg",
+      "video": "/signs/S.mp4"
+    },
+    {
+      "letter": "T",
+      "title": "Letter T",
+      "description": "Tuck your thumb between your index and middle fingers in a fist.",
+      "tip": "A small part of your thumb should remain visible.",
+      "kind": "alphabet",
+      "image": "/signs/T.jpg",
+      "video": "/signs/T.mp4"
+    },
+    {
+      "letter": "U",
+      "title": "Letter U",
+      "description": "Extend your index and middle fingers upward, together.",
+      "tip": "Keep the two fingers close; spreading them makes V.",
+      "kind": "alphabet",
+      "image": "/signs/U.jpg",
+      "video": "/signs/U.mp4"
+    },
+    {
+      "letter": "V",
+      "title": "Letter V",
+      "description": "Extend your index and middle fingers upward in a spread V.",
+      "tip": "Leave a clear gap between your index and middle fingers.",
+      "kind": "alphabet",
+      "image": "/signs/V.jpg",
+      "video": "/signs/V.mp4"
+    },
+    {
+      "letter": "W",
+      "title": "Letter W",
+      "description": "Spread your index, middle and ring fingers upward. Curl your pinky and thumb.",
+      "tip": "Show three clear fingers, spaced apart.",
+      "kind": "alphabet",
+      "image": "/signs/W.jpg",
+      "video": "/signs/W.mp4"
+    },
+    {
+      "letter": "X",
+      "title": "Letter X",
+      "description": "Hook your index finger while keeping the rest of your hand in a fist.",
+      "tip": "Bend the index finger at the middle joint.",
+      "kind": "alphabet",
+      "image": "/signs/X.jpg",
+      "video": "/signs/X.mp4"
+    },
+    {
+      "letter": "Y",
+      "title": "Letter Y",
+      "description": "Extend your thumb and pinky outward while curling the middle three fingers.",
+      "tip": "Stretch the two outer points, like a relaxed shaka.",
+      "kind": "alphabet",
+      "image": "/signs/Y.jpg",
+      "video": "/signs/Y.mp4"
+    },
+    {
+      "letter": "Z",
+      "title": "Letter Z",
+      "description": "Point your index finger out and draw the letter Z in the air.",
+      "tip": "This letter needs movement. Start at the top left of the Z.",
+      "motion": true,
+      "kind": "alphabet",
+      "image": "/signs/Z.jpg",
+      "video": "/signs/Z.mp4"
+    },
+    {
+      "letter": "hello",
+      "title": "Hello",
+      "description": "With your fingers together and palm facing out, touch your fingertips to your forehead and move your hand outward in a small salute.",
+      "tip": "A simple greeting: use a relaxed, friendly expression.",
+      "category": "Greetings",
+      "emoji": "👋",
+      "video": "/signs/hello.mp4",
+      "kind": "everyday",
+      "image": "/signs/hello.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/hello"
+    },
+    {
+      "letter": "thank-you",
+      "title": "Thank you",
+      "description": "Place your flat fingertips on your chin and move your hand forward toward the person you are thanking.",
+      "tip": "Move from your chin outward, not from your chest.",
+      "category": "Essentials",
+      "emoji": "🤟",
+      "video": "/signs/thank-you.mp4",
+      "kind": "everyday",
+      "image": "/signs/thank-you.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/thank-you"
+    },
+    {
+      "letter": "yes",
+      "title": "Yes",
+      "description": "Make a fist and nod it up and down, like a head nodding yes.",
+      "tip": "Keep your wrist flexible and the movement small.",
+      "category": "Essentials",
+      "emoji": "👍",
+      "video": "/signs/yes.mp4",
+      "kind": "everyday",
+      "image": "/signs/yes.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/yes"
+    },
+    {
+      "letter": "no",
+      "title": "No",
+      "description": "Extend your index and middle fingers, then tap them against your thumb twice.",
+      "tip": "Think of the fingers snapping together, without making a sound.",
+      "category": "Essentials",
+      "emoji": "✌️",
+      "video": "/signs/no.mp4",
+      "kind": "everyday",
+      "image": "/signs/no.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/no"
+    },
+    {
+      "letter": "love",
+      "title": "I love you",
+      "description": "Extend your thumb, index finger and pinky. Keep your middle and ring fingers folded.",
+      "tip": "This is the ASL handshape for I love you, not a letter.",
+      "category": "Expressions",
+      "emoji": "🤟",
+      "video": "/signs/love.mp4",
+      "kind": "everyday",
+      "image": "/signs/love.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/i-love-you"
+    },
+    {
+      "letter": "please",
+      "title": "Please",
+      "description": "Place your flat hand on your chest and move it in a small circle.",
+      "tip": "Keep your palm against your chest as you move.",
+      "category": "Essentials",
+      "emoji": "🙏",
+      "video": "/signs/please.mp4",
+      "kind": "everyday",
+      "image": "/signs/please.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/please"
+    },
+    {
+      "letter": "bye",
+      "title": "Bye",
+      "description": "Raise your open dominant hand near your shoulder, palm out, and bend your fingers down and back up a couple of times like a small wave.",
+      "tip": "Fingers stay together; a gentle wrist wave is also common.",
+      "category": "Greetings",
+      "emoji": "👋",
+      "video": "/signs/bye.mp4",
+      "kind": "everyday",
+      "image": "/signs/bye.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/bye"
+    },
+    {
+      "letter": "mom",
+      "title": "Mom",
+      "description": "Spread the fingers of your dominant hand in a 5 handshape and touch your thumb to your chin. Keep the fingers pointing up.",
+      "tip": "Mom is at the chin; Dad is at the forehead.",
+      "category": "Family",
+      "emoji": "👩",
+      "video": "/signs/mom.mp4",
+      "kind": "everyday",
+      "image": "/signs/mom.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/mom"
+    },
+    {
+      "letter": "dad",
+      "title": "Dad",
+      "description": "Spread the fingers of your dominant hand in a 5 handshape and touch your thumb to your forehead. Keep the fingers pointing up.",
+      "tip": "Dad is at the forehead; Mom is at the chin.",
+      "category": "Family",
+      "emoji": "👨",
+      "video": "/signs/dad.mp4",
+      "kind": "everyday",
+      "image": "/signs/dad.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/dad"
+    },
+    {
+      "letter": "grandma",
+      "title": "Grandma",
+      "description": "Start like Mom with your open hand and thumb at your chin, then move your hand forward and outward in two small arcs.",
+      "tip": "The outward movement distinguishes Grandma from Mom.",
+      "category": "Family",
+      "emoji": "👵",
+      "video": "/signs/grandma.mp4",
+      "kind": "everyday",
+      "image": "/signs/grandma.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/grandma"
+    },
+    {
+      "letter": "grandpa",
+      "title": "Grandpa",
+      "description": "Start like Dad with your open hand and thumb at your forehead, then move forward and outward in two small arcs.",
+      "tip": "The outward movement distinguishes Grandpa from Dad.",
+      "category": "Family",
+      "emoji": "👴",
+      "video": "/signs/grandpa.mp4",
+      "kind": "everyday",
+      "image": "/signs/grandpa.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/grandpa"
+    },
+    {
+      "letter": "aunt",
+      "title": "Aunt",
+      "description": "Make an A hand, a fist with your thumb beside the index finger, and twist it back and forth near your cheek or jaw.",
+      "tip": "A for Aunt, near the lower part of the face.",
+      "category": "Family",
+      "emoji": "👩",
+      "video": "/signs/aunt.mp4",
+      "kind": "everyday",
+      "image": "/signs/aunt.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/aunt"
+    },
+    {
+      "letter": "uncle",
+      "title": "Uncle",
+      "description": "Make a U hand with your index and middle fingers together and extended. Twist it back and forth beside your temple.",
+      "tip": "U for Uncle, near the upper part of the face.",
+      "category": "Family",
+      "emoji": "👨",
+      "video": "/signs/uncle.mp4",
+      "kind": "everyday",
+      "image": "/signs/uncle.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/uncle"
+    },
+    {
+      "letter": "happy",
+      "title": "Happy",
+      "description": "Hold your flat dominant hand against your chest and brush upward twice, lowering it slightly between strokes. Let your face look happy.",
+      "tip": "Two upward chest brushes; a relaxed smile helps.",
+      "category": "Feelings",
+      "emoji": "😊",
+      "video": "/signs/happy.mp4",
+      "kind": "everyday",
+      "image": "/signs/happy.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/happy"
+    },
+    {
+      "letter": "mad",
+      "title": "Mad",
+      "description": "Bend your spread fingers into a claw in front of your face, palm toward you. Pull the claw in toward your face, then lower it.",
+      "tip": "Use a firm movement and a frown; the fingers are bent, not flat.",
+      "category": "Feelings",
+      "emoji": "😠",
+      "video": "/signs/mad.mp4",
+      "kind": "everyday",
+      "image": "/signs/mad.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/mad"
+    },
+    {
+      "letter": "sleep",
+      "title": "Sleep",
+      "description": "Hold both hands open in front of your face, fingers spread and palms toward you. Draw them down while the fingers close together, ending near your chin.",
+      "tip": "Close your eyes as the hands move down; use both hands for this version.",
+      "category": "Daily life",
+      "emoji": "😴",
+      "video": "/signs/sleep.mp4",
+      "kind": "everyday",
+      "image": "/signs/sleep.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/sleep"
+    },
+    {
+      "letter": "eat",
+      "title": "Eat",
+      "description": "Bring your fingertips together with your thumb as if holding a small piece of food, then bring them to your lips as if putting food in your mouth.",
+      "tip": "Use a flattened O shape and touch at the lips.",
+      "category": "Food & drink",
+      "emoji": "🍽️",
+      "video": "/signs/eat.mp4",
+      "kind": "everyday",
+      "image": "/signs/eat.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/eat"
+    },
+    {
+      "letter": "drink",
+      "title": "Drink",
+      "description": "Curve your dominant hand into a C as if holding a cup. Bring it to your mouth and tip it toward you as if taking a sip.",
+      "tip": "Keep the C shape; tip the cup rather than touching with fingertips.",
+      "category": "Food & drink",
+      "emoji": "🥤",
+      "video": "/signs/drink.mp4",
+      "kind": "everyday",
+      "image": "/signs/drink.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/drink"
+    },
+    {
+      "letter": "who",
+      "title": "Who",
+      "description": "Bring your dominant index finger in front of your lips with your thumb near your chin, and make a small movement with the index finger.",
+      "tip": "Keep the hand near the chin and use a question face.",
+      "category": "Questions",
+      "emoji": "❓",
+      "video": "/signs/who.mp4",
+      "kind": "everyday",
+      "image": "/signs/who.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/who"
+    },
+    {
+      "letter": "what",
+      "title": "What",
+      "description": "Raise your dominant hand open with fingers spread and palm up and out in front of your chest. Hold briefly with a question face.",
+      "tip": "This version uses one hand; some signers use both hands.",
+      "category": "Questions",
+      "emoji": "❓",
+      "video": "/signs/what.mp4",
+      "kind": "everyday",
+      "image": "/signs/what.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/what"
+    },
+    {
+      "letter": "where",
+      "title": "Where",
+      "description": "Hold your index finger up beside your shoulder near chin height and shake the hand a little from side to side from the wrist.",
+      "tip": "The index finger is up; move the whole hand, not just the finger.",
+      "category": "Questions",
+      "emoji": "📍",
+      "video": "/signs/where.mp4",
+      "kind": "everyday",
+      "image": "/signs/where.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/where"
+    },
+    {
+      "letter": "why",
+      "title": "Why",
+      "description": "Touch the side of your forehead with your fingertips, then move forward and down while changing to a Y handshape, with thumb and pinky out.",
+      "tip": "Start at the forehead and finish with thumb and pinky extended.",
+      "category": "Questions",
+      "emoji": "❓",
+      "video": "/signs/why.mp4",
+      "kind": "everyday",
+      "image": "/signs/why.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/why"
+    },
+    {
+      "letter": "listen",
+      "title": "Listen",
+      "description": "Raise your dominant hand beside your ear with fingers together and slightly curved, as if cupping your ear to catch a sound.",
+      "tip": "Keep the hand close to the ear without touching it.",
+      "category": "Communication",
+      "emoji": "👂",
+      "video": "/signs/listen.mp4",
+      "kind": "everyday",
+      "image": "/signs/listen.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/listen"
+    },
+    {
+      "letter": "say",
+      "title": "Say",
+      "description": "Point your index finger toward your chin and lightly touch just below your lower lip. Keep the other fingers folded, then move away.",
+      "tip": "A short, light touch; some signers use two taps.",
+      "category": "Communication",
+      "emoji": "💬",
+      "video": "/signs/say.mp4",
+      "kind": "everyday",
+      "image": "/signs/say.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/say"
+    },
+    {
+      "letter": "talk",
+      "title": "Talk",
+      "description": "Hold a 4 hand, four fingers extended and thumb folded in, and bring the side of your index finger to your chin. Hold briefly, then lower it.",
+      "tip": "Some signers tap the chin twice; this version holds once.",
+      "category": "Communication",
+      "emoji": "🗣️",
+      "video": "/signs/talk.mp4",
+      "kind": "everyday",
+      "image": "/signs/talk.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/talk"
+    },
+    {
+      "letter": "shh",
+      "title": "Shh",
+      "speech": "shush",
+      "description": "Hold your index finger straight up against your lips and fold your other fingers. Hold briefly with your lips pressed together, then lower it.",
+      "tip": "The familiar quiet gesture; place the finger at the middle of the lips.",
+      "category": "Communication",
+      "emoji": "🤫",
+      "video": "/signs/shh.mp4",
+      "kind": "everyday",
+      "image": "/signs/shh.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/shh"
+    },
+    {
+      "letter": "see-you-later",
+      "title": "See you later",
+      "description": "Start with a V hand at your eye, then change to an L beside your cheek and move it forward and slightly down with the index finger pointing out.",
+      "tip": "The V at the eye changes to an L as the hand moves away.",
+      "category": "Greetings",
+      "emoji": "👋",
+      "video": "/signs/see-you-later.mp4",
+      "kind": "everyday",
+      "image": "/signs/see-you-later.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/see-you-later"
+    },
+    {
+      "letter": "i-miss-you",
+      "title": "I miss you",
+      "description": "Point your index finger toward your chest for I, then bend it into a hook and rest its knuckle side against your chin.",
+      "tip": "A wistful face helps convey missing someone.",
+      "category": "Expressions",
+      "emoji": "💛",
+      "video": "/signs/i-miss-you.mp4",
+      "kind": "everyday",
+      "image": "/signs/i-miss-you.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/i-miss-you"
+    },
+    {
+      "letter": "good-luck",
+      "title": "Good luck",
+      "description": "Touch your flat dominant fingertips to your chin and move forward and down while crossing your index and middle fingers in front of your chest.",
+      "tip": "Finish with crossed fingers and a warm, encouraging face.",
+      "category": "Expressions",
+      "emoji": "🍀",
+      "video": "/signs/good-luck.mp4",
+      "kind": "everyday",
+      "image": "/signs/good-luck.jpg",
+      "source": "https://www.aisa.solutions/asl/signs/good-luck"
+    },
+    {
+      "letter": "sorry",
+      "title": "Sorry",
+      "description": "Make an A hand, thumb beside the curled fingers, and rub it in a small clockwise circle on your chest a couple of times.",
+      "tip": "Keep the thumb along the side rather than across the fingers.",
+      "category": "Essentials",
+      "emoji": "🙏",
+      "video": "/signs/sorry.mp4",
+      "kind": "everyday",
+      "image": "/signs/sorry.jpg",
+      "source": "https://www.handspeak.com/word/2027/"
+    },
+    {
+      "letter": "help",
+      "title": "Help",
+      "description": "Make a loose A hand with your dominant hand and place it on your other open palm. Lift the supporting hand slightly to show help.",
+      "tip": "The open hand supports and lifts the A hand.",
+      "category": "Essentials",
+      "emoji": "🤝",
+      "video": "/signs/help.mp4",
+      "kind": "everyday",
+      "image": "/signs/help.jpg",
+      "source": "https://www.lifeprint.com/asl101/pages-signs/h/help.htm"
+    },
+    {
+      "letter": "water",
+      "title": "Water",
+      "description": "Make a W hand, with index, middle and ring fingers spread, and touch your index finger to your lips twice.",
+      "tip": "W for water; tap the lips twice, not the chin.",
+      "category": "Food & drink",
+      "emoji": "💧",
+      "video": "/signs/water.mp4",
+      "kind": "everyday",
+      "image": "/signs/water.jpg",
+      "source": "https://www.lifeprint.com/asl101/pages-signs/w/water.htm"
+    },
+    {
+      "letter": "good",
+      "title": "Good",
+      "description": "Touch your flat dominant fingertips to your chin, then move the hand down to meet your other open palm facing up.",
+      "tip": "This two-handed version uses the base palm; a one-handed version is also common.",
+      "category": "Essentials",
+      "emoji": "👍",
+      "video": "/signs/good.mp4",
+      "kind": "everyday",
+      "image": "/signs/good.jpg",
+      "source": "https://www.lifeprint.com/asl101/pages-signs/g/good.htm"
+    },
+    {
+      "letter": "bad",
+      "title": "Bad",
+      "description": "Place your flat dominant fingertips against your lips, then move your hand down and away, ending with the palm facing down.",
+      "tip": "Start at the lips, not the chin; imagine removing something bad from your mouth.",
+      "category": "Essentials",
+      "emoji": "👎",
+      "video": "/signs/bad.mp4",
+      "kind": "everyday",
+      "image": "/signs/bad.jpg",
+      "source": "https://www.lifeprint.com/asl101/pages-signs/b/bad.htm"
+    },
+    {
+      "letter": "more",
+      "title": "More",
+      "description": "Make flattened O hands and bring their fingertips together in front of your chest. The hands can tap together again.",
+      "tip": "Both hands use the same flattened O shape.",
+      "category": "Essentials",
+      "emoji": "➕",
+      "video": "/signs/more.mp4",
+      "kind": "everyday",
+      "image": "/signs/more.jpg",
+      "source": "https://www.lifeprint.com/asl101/pages-signs/m/more.htm"
+    },
+    {
+      "letter": "stop",
+      "title": "Stop",
+      "description": "Hold your non-dominant hand flat, palm up. Bring your dominant flat hand down pinky-side first to tap the other palm sharply.",
+      "tip": "Use a single firm contact; keep both hands flat rather than fists.",
+      "category": "Essentials",
+      "emoji": "✋",
+      "video": "/signs/stop.mp4",
+      "kind": "everyday",
+      "image": "/signs/stop.jpg",
+      "source": "https://www.pocketsign.org/asl/stop"
+    },
+    {
+      "letter": "0",
+      "title": "Number 0",
+      "kind": "number",
+      "image": "/signs/number-0.svg",
+      "description": "Curve your fingers and thumb into a round O shape.",
+      "tip": "The ASL number 0 looks like the letter O."
+    },
+    {
+      "letter": "1",
+      "title": "Number 1",
+      "kind": "number",
+      "image": "/signs/number-1.svg",
+      "description": "Raise your index finger and curl the other fingers into your palm.",
+      "tip": "Keep your palm facing inward for the ASL number 1."
+    },
+    {
+      "letter": "2",
+      "title": "Number 2",
+      "kind": "number",
+      "image": "/signs/number-2.svg",
+      "description": "Extend your index and middle fingers in a V.",
+      "tip": "Keep the two fingers clearly separated."
+    },
+    {
+      "letter": "3",
+      "title": "Number 3",
+      "kind": "number",
+      "image": "/signs/number-3.svg",
+      "description": "Extend your thumb, index finger, and middle finger.",
+      "tip": "The thumb is the third point, unlike the letter W."
+    },
+    {
+      "letter": "4",
+      "title": "Number 4",
+      "kind": "number",
+      "image": "/signs/number-4.svg",
+      "description": "Extend all four fingers and tuck your thumb across your palm.",
+      "tip": "Keep the four fingers together and visible."
+    },
+    {
+      "letter": "5",
+      "title": "Number 5",
+      "kind": "number",
+      "image": "/signs/number-5.svg",
+      "description": "Open your hand with all five fingers spread.",
+      "tip": "Keep your palm facing forward and fingers apart."
+    },
+    {
+      "letter": "6",
+      "title": "Number 6",
+      "kind": "number",
+      "image": "/signs/number-6.svg",
+      "description": "Touch your thumb to your pinky while extending the other three fingers.",
+      "tip": "The thumb and pinky form the contact point."
+    },
+    {
+      "letter": "7",
+      "title": "Number 7",
+      "kind": "number",
+      "image": "/signs/number-7.svg",
+      "description": "Touch your thumb to your ring finger while extending the other fingers.",
+      "tip": "The ring finger is the one that meets your thumb."
+    },
+    {
+      "letter": "8",
+      "title": "Number 8",
+      "kind": "number",
+      "image": "/signs/number-8.svg",
+      "description": "Touch your thumb to your middle finger while extending the other fingers.",
+      "tip": "Keep the index finger and pinky extended."
+    },
+    {
+      "letter": "9",
+      "title": "Number 9",
+      "kind": "number",
+      "image": "/signs/number-9.svg",
+      "description": "Touch your thumb to your index finger while extending the other fingers.",
+      "tip": "This resembles F, but the palm orientation differs in number signing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-a",
+      "prompt": "Which letter is shown?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "A is a fist with the thumb beside the index finger.",
+      "category": "Alphabet",
+      "image": "/signs/A.jpg"
+    },
+    {
+      "id": "q-b",
+      "prompt": "Which letter uses four straight fingers together and a tucked thumb?",
+      "options": [
+        "A",
+        "B",
+        "L",
+        "Y"
+      ],
+      "answer": 1,
+      "explanation": "B keeps four fingers straight together with the thumb across the palm.",
+      "category": "Alphabet",
+      "image": null
+    },
+    {
+      "id": "q-c",
+      "prompt": "Which letter is made by curving the fingers and thumb into an open C?",
+      "options": [
+        "C",
+        "O",
+        "S",
+        "E"
+      ],
+      "answer": 0,
+      "explanation": "C has an open curve; O closes into a circle.",
+      "category": "Alphabet",
+      "image": "/signs/C.jpg"
+    },
+    {
+      "id": "q-l",
+      "prompt": "Which letter forms a right angle with the index finger and thumb?",
+      "options": [
+        "V",
+        "L",
+        "Y",
+        "K"
+      ],
+      "answer": 1,
+      "explanation": "L is the index finger up and thumb out.",
+      "category": "Alphabet",
+      "image": "/signs/L.jpg"
+    },
+    {
+      "id": "q-y",
+      "prompt": "Which letter extends the thumb and pinky?",
+      "options": [
+        "I",
+        "Y",
+        "W",
+        "F"
+      ],
+      "answer": 1,
+      "explanation": "Y extends the two outer fingers: thumb and pinky.",
+      "category": "Alphabet",
+      "image": "/signs/Y.jpg"
+    },
+    {
+      "id": "q-j",
+      "prompt": "Which letter needs movement rather than a static handshape?",
+      "options": [
+        "A",
+        "J",
+        "B",
+        "F"
+      ],
+      "answer": 1,
+      "explanation": "J starts like I and traces a J with the pinky.",
+      "category": "Alphabet",
+      "image": null
+    },
+    {
+      "id": "q-z",
+      "prompt": "Which letter is drawn in the air with an index finger?",
+      "options": [
+        "Z",
+        "X",
+        "R",
+        "M"
+      ],
+      "answer": 0,
+      "explanation": "Z is traced as a zigzag in the air.",
+      "category": "Alphabet",
+      "image": null
+    },
+    {
+      "id": "q-hello",
+      "prompt": "What does the forehead salute mean?",
+      "options": [
+        "Please",
+        "Hello",
+        "Thank you",
+        "No"
+      ],
+      "answer": 1,
+      "explanation": "Hello begins at the forehead and moves outward.",
+      "category": "Everyday",
+      "image": "/signs/hello.jpg"
+    },
+    {
+      "id": "q-thank",
+      "prompt": "Which sign moves from the chin outward?",
+      "options": [
+        "Hello",
+        "Yes",
+        "Thank you",
+        "Please"
+      ],
+      "answer": 2,
+      "explanation": "Thank you moves from the chin toward the person.",
+      "category": "Everyday",
+      "image": "/signs/thank-you.jpg"
+    },
+    {
+      "id": "q-yes",
+      "prompt": "Which sign looks like a small fist nodding up and down?",
+      "options": [
+        "No",
+        "Yes",
+        "Hello",
+        "Please"
+      ],
+      "answer": 1,
+      "explanation": "Yes is a fist that nods like a head.",
+      "category": "Everyday",
+      "image": "/signs/yes.jpg"
+    },
+    {
+      "id": "q-no",
+      "prompt": "Which sign taps the index and middle fingers against the thumb?",
+      "options": [
+        "No",
+        "Yes",
+        "Love",
+        "Hello"
+      ],
+      "answer": 0,
+      "explanation": "No taps the fingers against the thumb twice.",
+      "category": "Everyday",
+      "image": "/signs/no.jpg"
+    },
+    {
+      "id": "q-love",
+      "prompt": "Which sign extends thumb, index finger and pinky?",
+      "options": [
+        "I love you",
+        "Please",
+        "Thank you",
+        "Hello"
+      ],
+      "answer": 0,
+      "explanation": "I love you uses the thumb, index and pinky together.",
+      "category": "Everyday",
+      "image": "/signs/love.jpg"
+    },
+    {
+      "id": "q-n1",
+      "prompt": "Which number is shown with one index finger raised?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Number 1 raises the index finger.",
+      "category": "Numbers",
+      "image": "/signs/number-1.svg"
+    },
+    {
+      "id": "q-n3",
+      "prompt": "Which number uses thumb, index and middle finger?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Number 3 includes the thumb as the third point.",
+      "category": "Numbers",
+      "image": "/signs/number-3.svg"
+    },
+    {
+      "id": "q-n5",
+      "prompt": "Which number shows all five fingers spread?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Number 5 opens the whole hand.",
+      "category": "Numbers",
+      "image": "/signs/number-5.svg"
+    },
+    {
+      "id": "q-n6",
+      "prompt": "Which number touches thumb to pinky?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Number 6 touches thumb and pinky.",
+      "category": "Numbers",
+      "image": "/signs/number-6.svg"
+    },
+    {
+      "id": "q-mom",
+      "prompt": "Which family sign touches the thumb to the chin?",
+      "options": [
+        "Dad",
+        "Mom",
+        "Uncle",
+        "Aunt"
+      ],
+      "answer": 1,
+      "explanation": "Mom uses an open hand with the thumb at the chin.",
+      "category": "Everyday",
+      "image": "/signs/mom.jpg"
+    },
+    {
+      "id": "q-dad",
+      "prompt": "Which family sign touches the thumb to the forehead?",
+      "options": [
+        "Mom",
+        "Grandma",
+        "Dad",
+        "Aunt"
+      ],
+      "answer": 2,
+      "explanation": "Dad uses an open hand with the thumb at the forehead.",
+      "category": "Everyday",
+      "image": "/signs/dad.jpg"
+    },
+    {
+      "id": "q-eat",
+      "prompt": "Which sign brings grouped fingertips toward the mouth?",
+      "options": [
+        "Drink",
+        "Eat",
+        "Sleep",
+        "Help"
+      ],
+      "answer": 1,
+      "explanation": "Eat brings the fingertips to the mouth as if taking a bite.",
+      "category": "Everyday",
+      "image": "/signs/eat.jpg"
+    },
+    {
+      "id": "q-drink",
+      "prompt": "Which sign uses a C-shaped hand like a cup at the mouth?",
+      "options": [
+        "Water",
+        "Eat",
+        "Drink",
+        "More"
+      ],
+      "answer": 2,
+      "explanation": "Drink tips a C hand toward the mouth.",
+      "category": "Everyday",
+      "image": "/signs/drink.jpg"
+    },
+    {
+      "id": "q-water",
+      "prompt": "Which sign taps a W hand at the lips?",
+      "options": [
+        "Water",
+        "What",
+        "Where",
+        "Why"
+      ],
+      "answer": 0,
+      "explanation": "Water uses W for water and taps the lips.",
+      "category": "Everyday",
+      "image": "/signs/water.jpg"
+    },
+    {
+      "id": "q-help",
+      "prompt": "Which sign lifts an A hand on the other open palm?",
+      "options": [
+        "Stop",
+        "Help",
+        "More",
+        "Sorry"
+      ],
+      "answer": 1,
+      "explanation": "Help lifts the A hand on a supporting palm.",
+      "category": "Everyday",
+      "image": "/signs/help.jpg"
+    },
+    {
+      "id": "q-sorry",
+      "prompt": "Which sign rubs an A hand in a circle on the chest?",
+      "options": [
+        "Please",
+        "Sorry",
+        "Good",
+        "Bad"
+      ],
+      "answer": 1,
+      "explanation": "Sorry uses an A hand in a circular chest motion.",
+      "category": "Everyday",
+      "image": "/signs/sorry.jpg"
+    },
+    {
+      "id": "q-stop",
+      "prompt": "Which sign taps a flat hand onto the other palm?",
+      "options": [
+        "More",
+        "Stop",
+        "Good",
+        "Help"
+      ],
+      "answer": 1,
+      "explanation": "Stop brings a flat dominant hand down onto the other palm.",
+      "category": "Everyday",
+      "image": "/signs/stop.jpg"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "signbridge",
+  "version": "2.0.5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run content && vite build && node scripts/generate-offline-manifest.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "electron": "electron .",
+    "build:win": "npm run build && node scripts/build-windows.mjs",
+    "python": "node scripts/run-python.mjs",
+    "content": "node scripts/generate-python-content.mjs"
+  },
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "0.10.32",
+    "@playwright/test": "^1.66.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "34.5.8",
+    "electron-builder": "^25.1.8",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.5"
+  },
+  "main": "electron/main.cjs",
+  "description": "Signbridge \u2014 private ASL fingerspelling and learning for Windows.",
+  "author": "Signbridge"
+}

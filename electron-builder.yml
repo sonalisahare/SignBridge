@@ -1,0 +1,57 @@
+appId: com.signbridge.app
+productName: Signbridge
+electronVersion: 34.5.8
+asar: true
+compression: normal
+npmRebuild: false
+electronLanguages:
+  - en-US
+directories:
+  output: .cache/electron-build-fixed
+  buildResources: electron
+files:
+  - dist/**/*
+  - electron/main.cjs
+  - electron/preload.cjs
+  - electron/python.cjs
+  - package.json
+  - '!dist/wasm/**'
+  - '!dist/models/**'
+  - '!dist/assets/classifier-*.js'
+  - '!dist/assets/vision_bundle-*.js'
+  - '!dist/sw.js'
+  - '!dist/offline-assets.json'
+  - '!dist/icons/*.svg'
+  - '!**/node_modules/**'
+extraResources:
+  - from: python/signbridge
+    to: python/app/signbridge
+    filter:
+      - '**/*'
+      - '!**/__pycache__/**'
+  - from: .cache/python-runtime
+    to: python/runtime
+  - from: python/models
+    to: python/keras
+    filter:
+      - asl-classifier.keras
+  - from: public/models
+    to: python/models
+    filter:
+      - hand_landmarker.task
+      - blaze_face_short_range.tflite
+      - asl-classifier.tflite
+      - asl-weights.json
+      - LICENSE-ASL.txt
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  icon: electron/icon.ico
+  requestedExecutionLevel: asInvoker
+  signAndEditExecutable: false
+portable:
+  artifactName: Signbridge.exe
+  requestExecutionLevel: user
+  unpackDirName: false
